@@ -1,4 +1,4 @@
-name = input("Enter your name: ")
+name = input("jashwanth: ")
 
 print("Hello,", name)
 print("Welcome to my Python journey!")# python-learning-
